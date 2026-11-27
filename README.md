@@ -30,6 +30,3 @@ Para compilar en Arduino IDE, los 8 archivos del kernel deben permanecer juntos 
 2. Seleccionar **Placa > ESP32 Dev Module** y el puerto COM correspondiente.
 3. Presionar **Subir** y abrir el **Monitor Serie** a **115200 baudios** (Nueva línea).
 4. Escribir `ayuda` para ver los comandos.
-
-## Enlace al Video
-Ver archivo `video.txt` o sección 7 de `docs/Reporte_Final.pdf`.
